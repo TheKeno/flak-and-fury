@@ -33,8 +33,11 @@ done and what's next; [TUNING.md](TUNING.md) for every data value.
 
 ## Project facts
 
-The general workflow (sessions, wrap-up, size watch) is in the owner's user-level `~/.claude/CLAUDE.md`,
-kept in the private repo `TheKeno/claude-workflow`.
+The general workflow (sessions, wrap-up, size watch) comes from the private repo
+`TheKeno/claude-workflow`; `/next`, `/backlog` and `/wrap-up` are copies in `.claude/` (update them
+with that repo's `sync.sh`).
+
+@~/Documents/Claude/claude-workflow/workflow.md
 
 - Test command: `node --test tests/`
 - Roadmap file: `ROADMAP.md` (data values in `TUNING.md`)
